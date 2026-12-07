@@ -2,66 +2,66 @@
 [[mgr.prepend_keymap]]
 on = ["o", "a", "c"]
 run = '''shell --orphan -- cadcraft "%h"'''
-desc = "Open with CADCraft"
+desc = "CADCraft"
 
 # DeckCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "k"]
 run = '''shell --orphan -- deckcraft "%h"'''
-desc = "Open with DeckCraft"
+desc = "DeckCraft"
 
 # DesignCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "d"]
 run = '''shell --orphan -- designcraft "%h"'''
-desc = "Open with DesignCraft"
+desc = "DesignCraft"
 
 # EffectCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "e"]
 run = '''shell --orphan -- effectcraft "%h"'''
-desc = "Open with EffectCraft"
+desc = "EffectCraft"
 
 # FilmCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "f"]
 run = '''shell --orphan -- filmcraft "%h"'''
-desc = "Open with FilmCraft"
+desc = "FilmCraft"
 
 # GridCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "g"]
 run = '''shell --orphan -- gridcraft "%h"'''
-desc = "Open with GridCraft"
+desc = "GridCraft"
 
 # LightCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "l"]
 run = '''shell --orphan -- lightcraft "%h"'''
-desc = "Open with LightCraft"
+desc = "LightCraft"
 
 # PhotoCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "p"]
 run = '''shell --orphan -- photocraft "%h"'''
-desc = "Open with PhotoCraft"
+desc = "PhotoCraft"
 
 # SoundCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "s"]
 run = '''shell --orphan -- soundcraft "%h"'''
-desc = "Open with SoundCraft"
+desc = "SoundCraft"
 # VectorCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "v"]
 run = '''shell --orphan -- vectorcraft "%h"'''
-desc = "Open with VectorCraft"
+desc = "VectorCraft"
 
 # WordCraft
 [[mgr.prepend_keymap]]
 on = ["o", "a", "w"]
 run = '''shell --orphan -- wordcraft "%h"'''
-desc = "Open with WordCraft"
+desc = "WordCraft"
 
 [[mgr.prepend_keymap]]
 on   = [ "<C-d>" ]
